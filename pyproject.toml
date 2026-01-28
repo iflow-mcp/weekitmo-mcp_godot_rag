@@ -1,5 +1,5 @@
 [project]
-name = "mcp-godotrag"
+name = "iflow-mcp_weekitmo-mcp-godotrag"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -21,6 +21,12 @@ dependencies = [
     "torch>=2.6.0",
     "transformers>=4.51.0",
 ]
+
+[project.scripts]
+mcp-godotrag = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "chunker", "convert_rst2md", "download_godot_docs", "test", "vectorizer", "vectorizer_api", "main_with_api"]
 
 [tool.pyright]
 venvPath = "."

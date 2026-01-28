@@ -1,0 +1,6 @@
+[$(date "+%Y-%m-%d %H:%M:%S")] [INFO] 开始分析项目...
+[$(date "+%Y-%m-%d %H:%M:%S")] [INFO] 项目类型: Python MCP服务端项目
+[$(date "+%Y-%m-%d %H:%M:%S")] [INFO] 使用FastMCP SDK，支持stdio协议
+[$(date "+%Y-%m-%d %H:%M:%S")] [INFO] 项目未过期，状态正常
+[$(date "+%Y-%m-%d %H:%M:%S")] [INFO] 本地测试完成: 项目成功构建，支持stdio协议，包含1个工具(get_godot_context)
+[$(date "+%Y-%m-%d %H:%M:%S")] [INFO] 测试环境变量: CHROMADB_PATH=/tmp/test_db, COLLECTION_NAME=test_collection
